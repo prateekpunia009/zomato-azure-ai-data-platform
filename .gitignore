@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+data/**/*.csv
+data/**/*.parquet
+dbt/target/
+dbt/logs/
+profiles.yml
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
